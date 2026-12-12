@@ -48,32 +48,33 @@ Dördü de **Apache-2.0**, **offline-first** ve **scriptable**. `ctxpack`, `envs
 
 ## Katkı istatistikleri
 
-2026-11-12 itibarıyla. Sayılar tüm repolarda benim açtığım PR ve issue'ları sayar; eski çalışmalar dahildir.
+2026-12-13 itibarıyla. Sayılar tüm repolarda benim açtığım PR ve issue'ları sayar; eski çalışmalar dahildir.
 
-**Pull request:** 196 toplam · 180 merge
+**Pull request:** 369 toplam · 313 merge
 
 | # | Repo | PR |
 | ---: | --- | ---: |
-| 1 | [LogYazicam](https://github.com/KodYazicam/LogYazicam) | 53 |
-| 2 | [KY-GamePlayer](https://github.com/KodYazicam/KY-GamePlayer) | 18 |
-| 3= | [wabot-aq](https://github.com/KodYazicam/wabot-aq), [KodYazicam](https://github.com/KodYazicam/KodYazicam) | 17'şer |
-| 5 | [libredb/libredb-studio](https://github.com/libredb/libredb-studio) | 16 |
+| 1 | [LogYazicam](https://github.com/KodYazicam/LogYazicam) | 84 |
+| 2 | [Stribog-Bot](https://github.com/KodYazicam/Stribog-Bot) | 46 |
+| 3 | [discord-music-panel](https://github.com/KodYazicam/discord-music-panel) | 41 |
+| 4 | [KodYazar-Bot](https://github.com/KodYazicam/KodYazar-Bot) | 36 |
+| 5 | [sparkcord](https://github.com/KodYazicam/sparkcord) | 29 |
 
-<sub>13'er adetle: `svgforge`; 10'ar adetle: `discord-music-panel`, `hookyard`; 8'er adetle: `Stribog-Bot`; 6'şar adetle: `ctxpack`, `envsentinel`; 4'er adetle: `sparkcord`; 3'er adetle: `libredb/libredb-database`; 2'şer adetle: `awesome-developer-portfolios`; upstream repolarda 13 PR daha.</sub>
+<sub>19 adetle: `KodYazicam`; 18'er adetle: `KY-GamePlayer`, `svgforge`; 17 adetle: `wabot-aq`; 16 adetle: `libredb/libredb-studio`; 15 adetle: `hookyard`; 6'şar adetle: `ctxpack`, `envsentinel`; 3'er adetle: `libredb/libredb-database`; 2'şer adetle: `awesome-developer-portfolios`; özel bir repoda 1; upstream repolarda 12 PR daha.</sub>
 
-**Issue:** 153 toplam · 4 açık
+**Issue:** 346 toplam · 67 açık
 
 | # | Repo | Issue |
 | ---: | --- | ---: |
-| 1 | [LogYazicam](https://github.com/KodYazicam/LogYazicam) | 57 |
-| 2 | [wabot-aq](https://github.com/KodYazicam/wabot-aq) | 17 |
-| 3 | [KY-GamePlayer](https://github.com/KodYazicam/KY-GamePlayer) | 16 |
-| 4 | [KodYazicam](https://github.com/KodYazicam/KodYazicam) | 14 |
-| 5 | [svgforge](https://github.com/KodYazicam/svgforge) | 12 |
+| 1 | [LogYazicam](https://github.com/KodYazicam/LogYazicam) | 85 |
+| 2 | [Stribog-Bot](https://github.com/KodYazicam/Stribog-Bot) | 55 |
+| 3 | [discord-music-panel](https://github.com/KodYazicam/discord-music-panel) | 53 |
+| 4 | [KodYazar-Bot](https://github.com/KodYazicam/KodYazar-Bot) | 31 |
+| 5 | [sparkcord](https://github.com/KodYazicam/sparkcord) | 30 |
 
-<sub>9'ar adetle: `hookyard`; 8'er adetle: `discord-music-panel`; 6'şar adetle: `Stribog-Bot`; 4'er adetle: `ctxpack`, `envsentinel`, `sparkcord`; 1'er adetle: `awesome-developer-portfolios` ve `libredb/libredb-studio`.</sub>
+<sub>18 adetle: `svgforge`; 17 adetle: `wabot-aq`; 16'şar adetle: `KY-GamePlayer`, `hookyard`; 15 adetle: `KodYazicam`; 4'er adetle: `ctxpack`, `envsentinel`; 1'er adetle: `awesome-developer-portfolios` ve `libredb/libredb-studio`.</sub>
 
-<sub>Açık: <a href="https://github.com/KodYazicam/sparkcord/issues/8">sparkcord#8</a> (<a href="https://github.com/bongurishi">@bongurishi</a>'ye atandı), <a href="https://github.com/KodYazicam/discord-music-panel/issues/23">discord-music-panel#23</a>, <a href="https://github.com/KodYazicam/Stribog-Bot/issues/19">Stribog-Bot#19</a>, <a href="https://github.com/KodYazicam/svgforge/issues/32">svgforge#32</a>.</sub>
+<sub>Açık dağılımı: `Stribog-Bot` 17 · `discord-music-panel` 17 · `KodYazar-Bot` 16 · `LogYazicam` 9 · `sparkcord` 4 · `hookyard` 2 · `svgforge` 1 · `KodYazicam` 1. [67 açık issue'nun tamamı](https://github.com/issues?q=is%3Aissue+is%3Aopen+author%3AKodYazicam).</sub>
 
 
 ---
