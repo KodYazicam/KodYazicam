@@ -74,7 +74,9 @@ Dördü de **Apache-2.0**, **offline-first** ve **scriptable**. `ctxpack`, `envs
 
 <sub>18 adetle: `svgforge`; 17 adetle: `wabot-aq`; 16'şar adetle: `KY-GamePlayer`, `hookyard`; 15 adetle: `KodYazicam`; 4'er adetle: `ctxpack`, `envsentinel`; 1'er adetle: `awesome-developer-portfolios` ve `libredb/libredb-studio`.</sub>
 
-<sub>Açık dağılımı: `Stribog-Bot` 17 · `discord-music-panel` 17 · `KodYazar-Bot` 16 · `LogYazicam` 9 · `sparkcord` 4 · `hookyard` 2 · `svgforge` 1 · `KodYazicam` 1. [67 açık issue'nun tamamı](https://github.com/issues?q=is%3Aissue+is%3Aopen+author%3AKodYazicam).</sub>
+<sub>18 adetle: `svgforge`; 17 adetle: `wabot-aq`; 16'şar adetle: `KY-GamePlayer`, `hookyard`; 15 adetle: `KodYazicam`; 4'er adetle: `ctxpack`, `envsentinel`; 1'er adetle: `awesome-developer-portfolios` ve `libredb/libredb-studio`.</sub>
+
+<sub>Açık: <a href="https://github.com/search?q=user%3AKodYazicam+is%3Aissue+is%3Aopen&amp;type=issues">tüm açık issue'lar</a>.</sub>
 
 
 ---
