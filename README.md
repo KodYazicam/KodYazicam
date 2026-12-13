@@ -74,7 +74,7 @@ As of 2026-12-13. Counts are authored by me across all repositories; historical 
 
 <sub>Also at 18: `svgforge`; at 17: `wabot-aq`; at 16: `KY-GamePlayer`, `hookyard`; at 15: `KodYazicam`; at 4: `ctxpack`, `envsentinel`; at 1 each: `awesome-developer-portfolios`, `libredb/libredb-studio`.</sub>
 
-<sub>Open by repository: `Stribog-Bot` 17 · `discord-music-panel` 17 · `KodYazar-Bot` 16 · `LogYazicam` 9 · `sparkcord` 4 · `hookyard` 2 · `svgforge` 1 · `KodYazicam` 1. [See all 67 open issues](https://github.com/issues?q=is%3Aissue+is%3Aopen+author%3AKodYazicam).</sub>
+<sub>Open: <a href="https://github.com/search?q=user%3AKodYazicam+is%3Aissue+is%3Aopen&amp;type=issues">all open issues</a>.</sub>
 
 
 ---
