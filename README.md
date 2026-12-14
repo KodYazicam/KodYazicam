@@ -45,6 +45,7 @@ All four are **Apache-2.0**, **offline-first**, and **scriptable**. `ctxpack`, `
 | **[LogYazicam](https://github.com/KodYazicam/LogYazicam)** | active · v2.0.0 | Self-hosted Discord logging bot with per-guild routing, filters, 88 event keys, 24 groups, 18 UI packs, per-event overrides, SQLite config, and Docker. |
 | **[discord-music-panel](https://github.com/KodYazicam/discord-music-panel)** | stable | Self-hosted multi-bot Discord music panel with a React dashboard. |
 | **[KodYazar-Bot](https://github.com/KodYazicam/KodYazar-Bot)** | active | All-in-one Discord server bot: announcements, backups, auto/reaction roles, temp voice, moderation, staff tracking, logging. Local-first, SQLite, TR/EN. |
+| **[Stribog-Bot](https://github.com/KodYazicam/Stribog-Bot)** | active | Discord.js v14 bot with moderation, per-guild economy, leveling, giveaways, tickets, and SQLite storage. |
 | **[awesome-developer-portfolios](https://github.com/KodYazicam/awesome-developer-portfolios)** | community | Curated list of developer portfolios. MIT, contributions welcome. |
 
 ## Contribution stats
