@@ -44,6 +44,7 @@ Dördü de **Apache-2.0**, **offline-first** ve **scriptable**. `ctxpack`, `envs
 | **[sparkcord](https://github.com/KodYazicam/sparkcord)** | beta | Dosya tabanlı Discord.js v14 framework'ü: slash + prefix komutlar, cooldown, yetki ve validator. |
 | **[LogYazicam](https://github.com/KodYazicam/LogYazicam)** | active · v2.0.0 | Sunucu bazlı yönlendirme, filtreler, 88 event anahtarı, 24 grup, 18 UI paketi, event bazlı override'lar, SQLite config ve Docker sunan self-hosted Discord log botu. |
 | **[discord-music-panel](https://github.com/KodYazicam/discord-music-panel)** | stable | React paneli olan self-hosted çoklu bot Discord müzik paneli. |
+| **[KodYazar-Bot](https://github.com/KodYazicam/KodYazar-Bot)** | active | All-in-one Discord sunucu botu: duyurular, yedekler, oto/tepki rolleri, geçici ses, moderasyon, yetkili takibi, loglama. Local-first, SQLite, TR/EN. |
 | **[awesome-developer-portfolios](https://github.com/KodYazicam/awesome-developer-portfolios)** | community | Derlenmiş developer portfolyo listesi. MIT, katkıya açık. |
 
 ## Katkı istatistikleri
