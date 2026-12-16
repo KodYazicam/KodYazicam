@@ -50,31 +50,31 @@ All four are **Apache-2.0**, **offline-first**, and **scriptable**. `ctxpack`, `
 
 ## Contribution stats
 
-As of 2026-12-13. Counts are authored by me across all repositories; historical work is included.
+As of 2026-12-16. Counts are authored by me across all repositories; historical work is included.
 
-**Pull requests:** 369 total · 313 merged
+**Pull requests:** 692 total · 674 merged
 
 | # | Repository | PRs |
 | ---: | --- | ---: |
-| 1 | [LogYazicam](https://github.com/KodYazicam/LogYazicam) | 84 |
-| 2 | [Stribog-Bot](https://github.com/KodYazicam/Stribog-Bot) | 46 |
-| 3 | [discord-music-panel](https://github.com/KodYazicam/discord-music-panel) | 41 |
-| 4 | [KodYazar-Bot](https://github.com/KodYazicam/KodYazar-Bot) | 36 |
-| 5 | [sparkcord](https://github.com/KodYazicam/sparkcord) | 29 |
+| 1 | [sparkcord](https://github.com/KodYazicam/sparkcord) | 113 |
+| 2 | [ctxpack](https://github.com/KodYazicam/ctxpack) | 91 |
+| 3 | [LogYazicam](https://github.com/KodYazicam/LogYazicam) | 84 |
+| 4 | [hookyard](https://github.com/KodYazicam/hookyard) | 65 |
+| 5 | [Stribog-Bot](https://github.com/KodYazicam/Stribog-Bot) | 55 |
 
-<sub>Also at 19: `KodYazicam`; at 18: `KY-GamePlayer`, `svgforge`; at 17: `wabot-aq`; at 16: `libredb/libredb-studio`; at 15: `hookyard`; at 6: `ctxpack`, `envsentinel`; at 3: `libredb/libredb-database`; at 2: `awesome-developer-portfolios`; 1 in a private repository; 12 further PRs in upstream repositories.</sub>
+<sub>Also at 54: `discord-music-panel`; at 53: `envsentinel`; at 37: `KodYazar-Bot`; at 32: `awesome-developer-portfolios`; at 22: `KodYazicam`; at 19: `svgforge`; at 18: `KY-GamePlayer`; at 17: `wabot-aq`; at 16: `libredb/libredb-studio`; at 3: `libredb/libredb-database`; at 1: `TurkMinecraft`; 12 further PRs across 11 upstream repositories.</sub>
 
-**Issues:** 346 total · 67 open
+**Issues:** 533 total · 3 open
 
 | # | Repository | Issues |
 | ---: | --- | ---: |
 | 1 | [LogYazicam](https://github.com/KodYazicam/LogYazicam) | 85 |
-| 2 | [Stribog-Bot](https://github.com/KodYazicam/Stribog-Bot) | 55 |
-| 3 | [discord-music-panel](https://github.com/KodYazicam/discord-music-panel) | 53 |
-| 4 | [KodYazar-Bot](https://github.com/KodYazicam/KodYazar-Bot) | 31 |
-| 5 | [sparkcord](https://github.com/KodYazicam/sparkcord) | 30 |
+| 2 | [hookyard](https://github.com/KodYazicam/hookyard) | 63 |
+| 3 | [ctxpack](https://github.com/KodYazicam/ctxpack) | 57 |
+| 4 | [Stribog-Bot](https://github.com/KodYazicam/Stribog-Bot) | 55 |
+| 5 | [sparkcord](https://github.com/KodYazicam/sparkcord) | 53 |
 
-<sub>Also at 18: `svgforge`; at 17: `wabot-aq`; at 16: `KY-GamePlayer`, `hookyard`; at 15: `KodYazicam`; at 4: `ctxpack`, `envsentinel`; at 1 each: `awesome-developer-portfolios`, `libredb/libredb-studio`.</sub>
+<sub>Also at 53: `discord-music-panel`; at 44: `envsentinel`; at 31: `KodYazar-Bot`; at 25: `awesome-developer-portfolios`; at 18: `svgforge`; at 17: `wabot-aq`; at 16: `KY-GamePlayer`; at 15: `KodYazicam`; at 1: `libredb/libredb-studio`.</sub>
 
 <sub>Open: <a href="https://github.com/search?q=user%3AKodYazicam+is%3Aissue+is%3Aopen&amp;type=issues">all open issues</a>.</sub>
 
@@ -119,3 +119,6 @@ Open issues and discussions are the fastest way in:
 - Website: [kodyazicam.github.io/KodYazicam](https://kodyazicam.github.io/KodYazicam/)
 
 <sub>Profile assets are generated locally with <a href="https://github.com/KodYazicam/svgforge">svgforge</a> · Content licensed <a href="./LICENSE">CC-BY-4.0</a>.</sub>
+
+
+<sub>Contributions (UTC+3) · 2026-12-16: **728** · 2026-12-15: **221** · total: **2,967**</sub>
